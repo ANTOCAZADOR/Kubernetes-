@@ -1,4 +1,4 @@
-# Practioa de kubernetes
+# Practica de kubernetes
 
 En mi caso ya tengo configurado Docker Desktop, Ubuntu y WSL. Así que vamos a comenzar configurando el Docker para hacer esta actividad. 
 
